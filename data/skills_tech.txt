@@ -1,0 +1,90 @@
+# Taxonomie de compétences (liste complémentaire à ESCO, extensible).
+# Format :  Canonique | type | familles (séparées par ,) | alias (séparés par ;)
+# type : tech | tool | soft | lang      Les compétences d'une même famille sont jugées "proches".
+# Pour ajouter une compétence : ajouter une ligne. Aucun code à modifier.
+
+# --- Langages de programmation ---
+Python | tech | lang-prog,lang-script | python3; py
+JavaScript | tech | lang-prog,web-front | js; ecmascript; es6; javascript es6
+TypeScript | tech | lang-prog,web-front | ts; typescript
+Java | tech | lang-prog,jvm | java se; java 17; java 11; j2ee; jee
+Kotlin | tech | lang-prog,jvm,mobile | kotlin
+Scala | tech | lang-prog,jvm,big-data | scala
+C++ | tech | lang-prog,lang-system | cpp; c plus plus
+C# | tech | lang-prog,dotnet | csharp; c sharp
+C | tech | lang-system | langage c; programmation c
+Go | tech | lang-prog,lang-system | golang
+Rust | tech | lang-prog,lang-system | rust
+PHP | tech | lang-prog,web-back | php7; php8
+Ruby | tech | lang-prog,lang-script | ruby; ruby on rails; rails
+Swift | tech | lang-prog,mobile | swift; swiftui
+R | tech | lang-prog,stats | langage r; r studio; rstudio
+MATLAB | tech | lang-prog,stats | matlab
+Bash | tech | lang-script,devops | shell; shell scripting; bash scripting; scripting shell
+SQL | tech | sql-lang,db | sql; requêtes sql; langage sql; t-sql; pl/sql; plsql
+HTML/CSS | tech | web-front | html; css; html5; css3; html/css; html5/css3; sass; scss
+# --- Frameworks web et mobile ---
+React | tech | web-front,js-framework | reactjs; react.js; react js
+Angular | tech | web-front,js-framework | angularjs; angular 2+
+Vue.js | tech | web-front,js-framework | vue; vuejs; vue js; nuxt
+Next.js | tech | web-front,js-framework | nextjs; next js
+Node.js | tech | web-back,js-runtime | nodejs; node js; node
+Express | tech | web-back,js-runtime | expressjs; express.js
+Django | tech | web-back,py-framework | django rest framework; drf
+Flask | tech | web-back,py-framework | flask
+FastAPI | tech | web-back,py-framework | fast api; fastapi
+Spring Boot | tech | web-back,jvm | spring; spring framework; spring boot; spring mvc
+Laravel | tech | web-back,php-framework | laravel
+Symfony | tech | web-back,php-framework | symfony
+.NET | tech | dotnet,web-back | dotnet; asp.net; .net core; asp.net core; .net framework
+Flutter | tech | mobile | flutter; dart
+React Native | tech | mobile,js-framework | react-native
+Android | tech | mobile | android; android studio; développement android
+iOS | tech | mobile | ios; développement ios; xcode
+REST API | tech | api | api rest; apis rest; restful; api restful; web services rest
+GraphQL | tech | api | graphql
+Microservices | tech | architecture | microservices; micro-services; architecture microservices; micro services
+# --- Bases de données ---
+PostgreSQL | tech | sql-db,db | postgres; postgresql; psql
+MySQL | tech | sql-db,db | mysql; mariadb
+Oracle Database | tech | sql-db,db | oracle; oracle db; oracle database
+SQL Server | tech | sql-db,db | sql server; mssql; microsoft sql server
+SQLite | tech | sql-db,db | sqlite
+MongoDB | tech | nosql-db,db | mongodb; mongo; bases nosql; nosql
+Redis | tech | nosql-db,db,cache | redis
+Elasticsearch | tech | nosql-db,db,search | elasticsearch; elastic search; elk; opensearch
+Cassandra | tech | nosql-db,db,big-data | cassandra
+Neo4j | tech | nosql-db,db | neo4j; base de données graphe; graph database
+# --- Data, IA et machine learning ---
+Machine Learning | tech | ml | apprentissage automatique; machine learning; ml; apprentissage statistique; statistical learning
+Deep Learning | tech | ml,dl | apprentissage profond; deep learning; réseaux de neurones; neural networks
+NLP | tech | ml,nlp | nlp; traitement automatique du langage naturel; traitement du langage naturel; tal; natural language processing; text mining; fouille de texte
+Computer Vision | tech | ml,dl,vision | vision par ordinateur; computer vision; traitement d'images; image processing; vision artificielle
+IA générative | tech | ml,genai | ia générative; generative ai; genai; gen ai; llm; llms; large language models; grands modèles de langage; modèles de langage
+RAG | tech | ml,genai | rag; retrieval augmented generation; retrieval-augmented generation
+Prompt Engineering | tech | genai | prompt engineering; ingénierie de prompts; conception de prompts
+Scikit-learn | tech | ml,py-lib | scikit-learn; sklearn; scikit learn
+TensorFlow | tech | dl,py-lib | tensorflow; tf; keras
+PyTorch | tech | dl,py-lib | pytorch; torch
+Hugging Face | tech | nlp,genai,py-lib | hugging face; huggingface; transformers; sentence-transformers; sentence transformers
+spaCy | tech | nlp,py-lib | spacy
+NLTK | tech | nlp,py-lib | nltk
+Pandas | tech | data-analysis,py-lib | pandas
+NumPy | tech | data-analysis,py-lib | numpy
+Data Analysis | tech | data-analysis | analyse de données; data analysis; analyse de donnees; data analytics; analyse statistique
+Data Science | tech | ml,data-analysis | data science; science des données; science des donnees
+Statistiques | tech | stats,data-analysis | statistiques; statistics; statistique; probabilités; modélisation statistique
+Data Engineering | tech | data-eng,big-data | data engineering; ingénierie des données; data engineer; pipelines de données; data pipelines; pipeline de données
+ETL | tech | data-eng | etl; elt; talend; informatica
+Apache Spark | tech | big-data,data-eng | spark; pyspark; apache spark
+Hadoop | tech | big-data | hadoop; hdfs; mapreduce
+Kafka | tech | big-data,streaming | kafka; apache kafka
+Airflow | tech | data-eng,orchestration | airflow; apache airflow
+dbt | tech | data-eng | dbt
+Power BI | tool | bi,dataviz | power bi; powerbi; power-bi
+Tableau Software | tool | bi,dataviz | tableau software; tableau desktop; tableau public; tableau server
+Data Visualization | tech | dataviz | data visualization; visualisation de données; dataviz; data viz; tableaux de bord; dashboards; dashboard
+Matplotlib | tech | dataviz,py-lib | matplotlib; seaborn; plotly
+Excel | tool | office | excel; microsoft excel; ms excel; tableurs
+Business Intelligence | tech | bi | business intelligence; bi; informatique décisionnelle; décisionnel
+MLOps | tech | ml,devops | mlops; mlflow; kubeflow

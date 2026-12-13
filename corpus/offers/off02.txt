@@ -1,0 +1,20 @@
+Développeur Full Stack confirmé H/F - CDI
+
+Notre entreprise
+Fintech en forte croissance, équipe de 25 personnes, télétravail partiel.
+
+Vos responsabilités
+- Concevoir et développer des fonctionnalités web de bout en bout
+- Participer à la revue de code et à l'amélioration continue
+
+Compétences requises
+- 3 ans d'expérience minimum en développement web
+- JavaScript, React et Node.js
+- Bases de données relationnelles : PostgreSQL
+- Conception d'API REST
+- Git
+
+Compétences appréciées
+- TypeScript
+- Docker et intégration continue
+- Pratique des méthodes agiles

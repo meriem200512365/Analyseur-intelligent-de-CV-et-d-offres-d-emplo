@@ -1,0 +1,21 @@
+Stage PFE - Data Scientist NLP (6 mois)
+
+À propos de nous
+Atlas Labs est une startup marocaine spécialisée dans l'analyse de textes pour la banque.
+
+Missions
+- Développer des modèles de traitement du langage naturel pour classer des documents
+- Exposer les modèles via des API
+- Présenter les résultats à l'équipe métier
+
+Profil recherché
+- Étudiant(e) en Bac+5 (cycle ingénieur ou Master) en informatique ou en IA
+- Maîtrise de Python et de SQL (requis)
+- Connaissances solides en machine learning et en NLP
+- Maîtrise de Git
+- Anglais courant (lu et écrit)
+- Esprit d'équipe et bon relationnel
+
+Atouts
+- Expérience avec Hugging Face ou les LLM est un plus
+- Notions de Docker appréciées

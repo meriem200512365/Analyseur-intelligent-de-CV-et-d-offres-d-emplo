@@ -1,0 +1,211 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex">
+  <title>Administration — Analyseur de CV</title>
+  <link rel="icon" href="/static/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+<a class="skip" href="#main">Aller au contenu</a>
+
+<header class="top">
+  <div class="wrap top-row">
+    <div class="brand">
+      <svg class="logo" viewBox="0 0 40 40" aria-hidden="true"><rect width="40" height="40" rx="10"/><path d="M12 20.5l5.5 5.5L28 15"/></svg>
+      <div>
+        <h1>Administration</h1>
+        <p class="sub">Modèles d'IA, seuils, journaux et erreurs.</p>
+      </div>
+    </div>
+    <div class="top-actions">
+      <a class="btn ghost" href="/">← Retour à l'analyse</a>
+      <button id="logout" class="ghost" type="button" hidden>Se déconnecter</button>
+    </div>
+  </div>
+</header>
+
+<main id="main" class="wrap">
+  <section id="login" class="card login" aria-labelledby="login-title">
+    <h2 id="login-title">Connexion</h2>
+    <p class="hint">Saisissez le jeton défini dans la variable d'environnement <code>CVA_ADMIN_TOKEN</code> du serveur. Il reste en mémoire le temps de cette session et n'est jamais stocké par le navigateur.</p>
+    <form id="login-form" novalidate>
+      <div class="field">
+        <label for="token">Jeton d'administration</label>
+        <input id="token" type="password" autocomplete="off" aria-describedby="err">
+      </div>
+      <div class="row"><button id="connect" class="primary" type="submit">Se connecter</button></div>
+      <div id="err" class="msg error" role="alert" hidden></div>
+    </form>
+  </section>
+
+  <div id="panel" hidden>
+    <section class="card" aria-labelledby="state-title">
+      <div class="card-head">
+        <h2 id="state-title">État du service</h2>
+        <button id="refresh" type="button">Actualiser</button>
+      </div>
+      <div class="stats" id="stats"></div>
+      <dl class="facts" id="facts"></dl>
+      <div id="state-msg" class="msg error" role="alert" hidden></div>
+    </section>
+
+    <form id="config-form" novalidate>
+      <div class="admin-grid">
+        <section class="card" aria-labelledby="models-title">
+          <h2 id="models-title">Modèles d'IA</h2>
+          <fieldset>
+            <legend>Embeddings (similarité sémantique)</legend>
+            <div class="field">
+              <label for="emb-backend">Backend</label>
+              <select id="emb-backend">
+                <option>auto</option><option>sentence-transformers</option><option>hashing</option>
+              </select>
+            </div>
+            <div class="field">
+              <label for="emb-model">Modèle</label>
+              <input id="emb-model" type="text" list="emb-models" autocomplete="off">
+              <datalist id="emb-models">
+                <option value="paraphrase-multilingual-MiniLM-L12-v2"></option>
+                <option value="intfloat/multilingual-e5-base"></option>
+                <option value="BAAI/bge-m3"></option>
+              </datalist>
+            </div>
+          </fieldset>
+
+          <fieldset>
+            <legend>Modèle de langage (recommandations)</legend>
+            <div class="field">
+              <label for="llm-backend">Backend</label>
+              <select id="llm-backend">
+                <option>template</option><option>anthropic</option><option>openai_compatible</option>
+              </select>
+            </div>
+            <div class="field">
+              <label for="llm-model">Modèle</label>
+              <input id="llm-model" type="text" autocomplete="off">
+            </div>
+            <div class="field">
+              <label for="llm-url">URL de base <span class="hint">(ex. http://localhost:11434/v1 pour Ollama)</span></label>
+              <input id="llm-url" type="text" autocomplete="off">
+            </div>
+            <div class="field">
+              <label for="llm-keyenv">Variable d'environnement de la clé d'API <span class="hint">(la clé elle-même n'est jamais saisie ici)</span></label>
+              <input id="llm-keyenv" type="text" autocomplete="off">
+            </div>
+            <div class="field">
+              <label for="llm-temp">Température <span class="hint">(de 0 à 1,5)</span></label>
+              <input id="llm-temp" type="number" step="0.1" min="0" max="1.5" inputmode="decimal" aria-describedby="e-llm-temp">
+              <p class="field-error" id="e-llm-temp" hidden></p>
+            </div>
+          </fieldset>
+        </section>
+
+        <section class="card" aria-labelledby="scoring-title">
+          <h2 id="scoring-title">Seuils et pondérations</h2>
+          <fieldset>
+            <legend>Seuils de classification (T8)</legend>
+            <div class="field">
+              <label for="tau-h">τ_h — acquise / à valoriser</label>
+              <input id="tau-h" type="number" step="0.01" min="0" max="1" inputmode="decimal" aria-describedby="e-tau-h">
+              <p class="field-error" id="e-tau-h" hidden></p>
+            </div>
+            <div class="field">
+              <label for="tau-b">τ_b — proche</label>
+              <input id="tau-b" type="number" step="0.01" min="0" max="1" inputmode="decimal" aria-describedby="e-tau-b">
+              <p class="field-error" id="e-tau-b" hidden></p>
+            </div>
+            <p class="hint">Règle : 0 &lt; τ_b &lt; τ_h ≤ 1.</p>
+          </fieldset>
+
+          <fieldset>
+            <legend>Pondérations du score (T9)</legend>
+            <div class="weights">
+              <div class="field">
+                <label for="w-required">Compétences requises</label>
+                <input id="w-required" type="number" step="0.01" min="0" inputmode="decimal" aria-describedby="e-w-required">
+                <p class="field-error" id="e-w-required" hidden></p>
+              </div>
+              <div class="field">
+                <label for="w-preferred">Compétences souhaitées</label>
+                <input id="w-preferred" type="number" step="0.01" min="0" inputmode="decimal" aria-describedby="e-w-preferred">
+                <p class="field-error" id="e-w-preferred" hidden></p>
+              </div>
+              <div class="field">
+                <label for="w-experience">Expérience</label>
+                <input id="w-experience" type="number" step="0.01" min="0" inputmode="decimal" aria-describedby="e-w-experience">
+                <p class="field-error" id="e-w-experience" hidden></p>
+              </div>
+              <div class="field">
+                <label for="w-education">Formation</label>
+                <input id="w-education" type="number" step="0.01" min="0" inputmode="decimal" aria-describedby="e-w-education">
+                <p class="field-error" id="e-w-education" hidden></p>
+              </div>
+              <div class="field">
+                <label for="w-semantic">Proximité sémantique</label>
+                <input id="w-semantic" type="number" step="0.01" min="0" inputmode="decimal" aria-describedby="e-w-semantic">
+                <p class="field-error" id="e-w-semantic" hidden></p>
+              </div>
+            </div>
+            <p class="hint" id="w-sum"></p>
+          </fieldset>
+        </section>
+      </div>
+
+      <div class="savebar">
+        <span id="dirty" class="hint" aria-live="polite">Aucune modification</span>
+        <div class="row">
+          <button id="reset" class="ghost" type="button" disabled>Annuler</button>
+          <button id="save" class="primary" type="submit" disabled>Enregistrer</button>
+        </div>
+      </div>
+      <div id="save-msg" class="msg" role="status" hidden></div>
+    </form>
+
+    <section class="card" aria-labelledby="maint-title">
+      <h2 id="maint-title">Maintenance</h2>
+      <div class="actions-grid">
+        <div>
+          <p>Envoie une requête de test (« ping ») au modèle de langage configuré.</p>
+          <button id="test" type="button">Tester le modèle de langage</button>
+        </div>
+        <div>
+          <p>Supprime les fichiers temporaires et les analyses arrivées à échéance, selon la configuration.</p>
+          <button id="purge" type="button">Lancer la purge</button>
+        </div>
+      </div>
+      <div id="maint-msg" class="msg" role="status" hidden></div>
+    </section>
+
+    <section class="card" aria-labelledby="logs-title">
+      <div class="card-head">
+        <div>
+          <h2 id="logs-title">Journaux</h2>
+          <p class="hint">Événements techniques uniquement : aucun contenu de CV ni d'offre n'est journalisé.</p>
+        </div>
+        <div class="row">
+          <label class="sr-only" for="lvl">Filtrer par niveau</label>
+          <select id="lvl" style="width:auto">
+            <option value="">Tous les niveaux</option>
+            <option value="ERROR">Erreurs</option>
+            <option value="WARNING">Avertissements</option>
+            <option value="INFO">Informations</option>
+          </select>
+          <button id="reload" type="button">Actualiser</button>
+        </div>
+      </div>
+      <div class="table-wrap" role="region" aria-labelledby="logs-title" tabindex="0">
+        <table class="stack logs-table">
+          <thead><tr><th scope="col">Date</th><th scope="col">Niveau</th><th scope="col">Événement</th><th scope="col">Détail</th></tr></thead>
+          <tbody id="logs"></tbody>
+        </table>
+      </div>
+      <div id="logs-msg" class="msg error" role="alert" hidden></div>
+    </section>
+  </div>
+</main>
+<script src="/static/admin.js"></script>
+</body>
+</html>

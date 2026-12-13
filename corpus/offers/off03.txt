@@ -1,0 +1,20 @@
+Senior Data Engineer
+
+About the role
+We are a Berlin-based scale-up building a real-time analytics platform.
+
+What you'll do
+- Design, build and operate data pipelines
+- Own the orchestration layer and data quality checks
+
+Requirements
+- 5+ years of experience in data engineering
+- Strong Python and SQL
+- Hands-on experience with Apache Spark and Airflow
+- Experience with AWS
+- Solid understanding of ETL design
+
+Nice to have
+- Kafka
+- Terraform or other infrastructure-as-code tools
+- Kubernetes

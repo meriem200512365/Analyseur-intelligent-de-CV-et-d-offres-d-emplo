@@ -1,0 +1,56 @@
+# Suite de la taxonomie : cloud, DevOps, outils, méthodes, compétences comportementales, langues.
+# Même format que skills_tech.txt.
+
+# --- Cloud et DevOps ---
+Docker | tool | container,devops | docker; conteneurs; conteneurisation; containers; docker compose
+Kubernetes | tool | container,devops,orchestration | kubernetes; k8s; helm; openshift
+AWS | tool | cloud | aws; amazon web services; ec2; s3; lambda; aws lambda
+Azure | tool | cloud | azure; microsoft azure
+Google Cloud | tool | cloud | gcp; google cloud; google cloud platform; bigquery
+Cloud Computing | tech | cloud | cloud computing; cloud; informatique en nuage
+Terraform | tool | iac,devops | terraform; infrastructure as code; iac; infrastructure en tant que code; ansible
+CI/CD | tech | devops,ci | ci/cd; cicd; intégration continue; déploiement continu; continuous integration; continuous delivery; pipelines ci/cd
+Jenkins | tool | ci,devops | jenkins
+GitLab CI | tool | ci,devops | gitlab ci; gitlab-ci; gitlab ci/cd; github actions
+Git | tool | vcs | git; github; gitlab; bitbucket; gestion de versions; version control; contrôle de version
+Linux | tech | os,devops | linux; unix; ubuntu; debian; administration linux; centos
+Monitoring | tech | devops,observability | monitoring; supervision; observabilité; observability; prometheus; grafana
+Réseaux | tech | network | réseaux; networking; tcp/ip; administration réseau; réseaux informatiques; network administration
+Cybersécurité | tech | security | cybersécurité; cybersecurity; sécurité informatique; sécurité des systèmes d'information; security; pentest; tests d'intrusion
+Tests automatisés | tech | testing | tests automatisés; tests unitaires; unit testing; automated testing; pytest; junit; selenium; cypress; test automation; tdd
+API Gateway | tech | api | api gateway; kong; swagger; openapi
+# --- Outils et méthodes de travail ---
+Jira | tool | pm-tool | jira; confluence; trello; asana
+Agile | tech | method | agile; méthodes agiles; méthodologie agile; agilité
+Scrum | tech | method | scrum; scrum master; sprint; sprints
+Kanban | tech | method | kanban
+Gestion de projet | tech | pm | gestion de projet; gestion de projets; project management; pilotage de projet; conduite de projet; chef de projet
+Product Management | tech | pm | product management; gestion de produit; product owner; product manager
+UML | tech | modeling | uml; modélisation uml; merise; modélisation de données; data modeling
+Figma | tool | design | figma; maquettes; wireframes; wireframing; adobe xd; ux; ui/ux; ux/ui; ui design; ux design
+SAP | tool | erp | sap; sap erp; erp; odoo
+Salesforce | tool | crm | salesforce; crm; hubspot
+Microsoft Office | tool | office | microsoft office; pack office; suite office; powerpoint; office 365; ms office
+# --- Compétences comportementales ---
+Communication | soft | soft-comm | communication; compétences de communication; communication orale; communication écrite; communication skills; excellent communicant; sens de la communication; aisance relationnelle
+Travail en équipe | soft | soft-team | travail en équipe; esprit d'équipe; teamwork; team player; collaboration; travail collaboratif; collaborative; collaborer
+Leadership | soft | soft-lead | leadership; management d'équipe; encadrement d'équipe; team management; people management; management; encadrer une équipe
+Autonomie | soft | soft-initiative | autonomie; autonome; self-motivated; self-starter; initiative; esprit d'initiative; proactivité; proactif; proactive
+Rigueur | soft | soft-rigor | rigueur; rigoureux; rigoureuse; sens du détail; souci du détail; attention to detail; detail-oriented
+Esprit d'analyse | soft | soft-think | esprit d'analyse; esprit analytique; capacité d'analyse; analytical skills; analytical thinking; analytical mindset; sens de l'analyse; analytique
+Résolution de problèmes | soft | soft-think | résolution de problèmes; résolution de problème; problem solving; problem-solving; esprit de synthèse
+Adaptabilité | soft | soft-adapt | adaptabilité; adaptable; capacité d'adaptation; flexibilité; flexible; adaptability; polyvalence; polyvalent
+Créativité | soft | soft-think | créativité; créatif; créative; creativity; creative thinking; innovation; esprit d'innovation
+Gestion du temps | soft | soft-rigor | gestion du temps; gestion des priorités; time management; respect des délais; sens des priorités; prioritization; meeting deadlines
+Esprit critique | soft | soft-think | esprit critique; critical thinking; sens critique
+Curiosité | soft | soft-adapt | curiosité; curieux; curieuse; curiosity; envie d'apprendre; capacité d'apprentissage; fast learner; quick learner; veille technologique; technology watch
+Gestion de la relation client | soft | soft-comm | relation client; gestion de la relation client; customer relationship; sens du service; customer service; customer focus
+Négociation | soft | soft-comm | négociation; negotiation; négocier
+Prise de parole en public | soft | soft-comm | prise de parole en public; public speaking; présentations orales; oral presentations; pédagogie
+# --- Langues parlées ---
+Anglais | lang | spoken | anglais; english; toeic; toefl; ielts
+Français | lang | spoken | français; francais; french; delf; dalf
+Arabe | lang | spoken | arabe; arabic; arabe dialectal; darija
+Espagnol | lang | spoken | espagnol; spanish; español
+Allemand | lang | spoken | allemand; german; deutsch
+Amazigh | lang | spoken | amazigh; tamazight; berbère

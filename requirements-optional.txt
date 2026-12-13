@@ -1,0 +1,4 @@
+# Améliorations facultatives (non testées dans l'environnement de développement, sans accès à Hugging Face) :
+sentence-transformers>=3.0   # embeddings multilingues (MiniLM, multilingual-e5-base, BGE-M3) : active le backend « sentence-transformers »
+lingua-language-detector     # détection de langue (T1) plus fine que le repli par mots vides
+spacy>=3.7                   # NER personnes pour l'anonymisation (T3) : python -m spacy download fr_core_news_sm

@@ -1,0 +1,25 @@
+Nadia Chraibi
+Analyste de données (reconversion)
+nadia.chraibi@example.com | 0661 00 11 22
+
+Profil
+Après 8 ans en comptabilité, je me reconvertis vers l'analyse de données. Rigoureuse, j'ai l'esprit d'analyse et le goût de la communication.
+
+Compétences
+Excel (avancé), SQL, Power BI, notions de Python, statistiques descriptives
+
+Expérience professionnelle
+Comptable senior - Cabinet Fiducia, Casablanca   01/2018 - 12/2025
+- Clôtures mensuelles, reporting financier et tableaux de bord sous Excel
+- Pilotage de projets de migration comptable (gestion de projet)
+- Formation de collègues aux nouveaux outils
+
+Formation
+Certificat Data Analyst (formation en ligne) - 2025
+Master en gestion financière - 2015 - 2017
+
+Certifications
+Microsoft Power BI Data Analyst Associate
+
+Langues
+Français, Anglais (intermédiaire), Arabe

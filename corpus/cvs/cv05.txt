@@ -1,0 +1,27 @@
+Karim Tazi
+Machine Learning Engineer
+karim.tazi@example.com | +44 7700 900123
+
+Profile
+ML engineer with 5 years of experience shipping NLP and computer vision models to production. Led a team of four.
+
+Skills
+Python, PyTorch, TensorFlow, scikit-learn, Hugging Face
+Machine Learning, Deep Learning, NLP, Computer Vision, MLOps
+AWS, Docker, Kubernetes, Git, SQL
+Leadership, problem solving
+
+Experience
+Senior ML Engineer - VisionAI, London   01/2022 - 10/2026
+- Deployed transformer models with Docker and Kubernetes on AWS
+- Built MLOps pipelines with MLflow and CI/CD
+- Led a team of four engineers
+
+ML Engineer - DataCorp, London   06/2021 - 12/2021
+- Computer vision models for quality inspection
+
+Education
+PhD in Computer Science, University of Manchester - 2017 - 2021
+
+Languages
+English (native), Arabic (fluent)

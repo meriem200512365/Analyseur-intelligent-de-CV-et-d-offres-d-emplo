@@ -1,0 +1,97 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Analyseur de CV et d'offres d'emploi</title>
+  <link rel="icon" href="/static/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+<a class="skip" href="#main">Aller au contenu</a>
+
+<header class="top">
+  <div class="wrap top-row">
+    <div class="brand">
+      <svg class="logo" viewBox="0 0 40 40" aria-hidden="true"><rect width="40" height="40" rx="10"/><path d="M12 20.5l5.5 5.5L28 15"/></svg>
+      <div>
+        <h1>Analyseur de CV et d'offres d'emploi</h1>
+        <p class="sub">Comparez votre CV à une offre, repérez les écarts et obtenez des conseils fidèles à votre CV.</p>
+      </div>
+    </div>
+  </div>
+</header>
+
+<main id="main" class="wrap">
+  <section class="callout no-print" aria-labelledby="priv-title">
+    <h2 id="priv-title">Vos données</h2>
+    <ul>
+      <li>Votre CV est analysé puis oublié : le fichier n'est pas conservé.</li>
+      <li>Nom, e-mail, téléphone, âge, genre et nationalité sont retirés avant l'analyse.</li>
+      <li>Une analyse n'est conservée dans votre historique que si vous le demandez, et vous pouvez la supprimer à tout moment.</li>
+      <li>Le score est une <strong>estimation</strong> : il n'est pas une décision de recrutement.</li>
+    </ul>
+  </section>
+
+  <div class="inputs no-print">
+    <section class="card" id="s1" aria-labelledby="s1-title">
+      <h2 id="s1-title"><span class="num" aria-hidden="true">1</span>Votre CV</h2>
+      <label class="dropzone" for="cv-file">
+        <span class="icon" aria-hidden="true">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 15V4M7 9l5-5 5 5M4 15v4a1 1 0 0 0 1 1h14a1 1 0 0 0 1-1v-4"/></svg>
+        </span>
+        <span class="dropzone-text">
+          <strong>Importer un fichier</strong>
+          <span id="cv-file-hint">PDF, DOCX ou texte · ou glissez le fichier ici</span>
+        </span>
+        <input class="sr-only" id="cv-file" type="file" accept=".pdf,.docx,.txt,.md">
+      </label>
+      <div id="cv-msg" class="msg" role="status" hidden></div>
+      <div class="field">
+        <label for="cv-text">Texte du CV <span class="hint">(vérifiez-le ou collez-le directement)</span></label>
+        <textarea id="cv-text" rows="10" aria-describedby="cv-count cv-min" placeholder="Collez ici le texte de votre CV si l'import échoue ou si vous préférez."></textarea>
+        <div class="field-foot"><span id="cv-count" class="count">0 caractère</span><span id="cv-min" class="hint"></span></div>
+      </div>
+    </section>
+
+    <section class="card" id="s2" aria-labelledby="s2-title">
+      <h2 id="s2-title"><span class="num" aria-hidden="true">2</span>L'offre d'emploi</h2>
+      <div class="field">
+        <label for="offer-text">Texte de l'offre <span class="hint">(copiez-collez l'annonce complète)</span></label>
+        <textarea id="offer-text" rows="10" aria-describedby="offer-count offer-min" placeholder="Collez ici le texte de l'offre : missions, profil recherché, compétences..."></textarea>
+        <div class="field-foot"><span id="offer-count" class="count">0 caractère</span><span id="offer-min" class="hint"></span></div>
+      </div>
+    </section>
+  </div>
+
+  <section class="card no-print" id="s3" aria-labelledby="s3-title">
+    <h2 id="s3-title"><span class="num" aria-hidden="true">3</span>Lancer l'analyse</h2>
+    <label class="check"><input id="ack" type="checkbox"> <span>J'ai lu l'information sur le traitement de mes données et j'accepte l'analyse de mon CV.</span></label>
+    <label class="check"><input id="save" type="checkbox"> <span>Conserver cette analyse dans mon historique (facultatif).</span></label>
+    <div class="row">
+      <button id="go" class="primary" type="button" disabled aria-describedby="go-hint">Analyser</button>
+      <span id="busy" class="busy" role="status" hidden><span class="spinner" aria-hidden="true"></span><span id="busy-text">Analyse en cours…</span></span>
+    </div>
+    <p id="go-hint" class="hint"></p>
+    <div id="err" class="msg error" role="alert" hidden></div>
+  </section>
+
+  <section id="results" aria-live="off" hidden></section>
+
+  <section class="card" id="hist-card" aria-labelledby="hist-title">
+    <div class="card-head">
+      <h2 id="hist-title">Mon historique</h2>
+      <button id="hist-clear" class="link danger" type="button" hidden>Tout supprimer</button>
+    </div>
+    <div id="hist-msg" class="msg error" role="alert" hidden></div>
+    <ul id="hist" class="hist"></ul>
+    <p id="hist-empty" class="hint">Aucune analyse conservée. Cochez « Conserver cette analyse » avant de lancer une analyse pour la retrouver ici.</p>
+  </section>
+</main>
+
+<footer class="wrap foot">
+  <p>Outil d'aide à la candidature. Il ne remplace pas le processus de recrutement et ne prend aucune décision d'embauche ou de rejet.</p>
+</footer>
+<script src="/static/app.js"></script>
+</body>
+</html>

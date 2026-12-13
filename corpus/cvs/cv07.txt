@@ -1,0 +1,25 @@
+Anas Lahlou
+Étudiant en réseaux et cybersécurité
+anas.lahlou@example.com | +212 6 55 44 33 22
+
+Compétences
+Systèmes : Linux, Bash
+Réseaux : TCP/IP, Wireshark, pfSense
+Sécurité : tests d'intrusion, Metasploit
+Programmation : Python
+Outils : Git, Docker
+
+Projets
+- Laboratoire d'attaque et de défense : pentest d'une application web, rapport de vulnérabilités
+- Scripts Python d'analyse de journaux réseau
+
+Formation
+Licence professionnelle Réseaux et Systèmes - 2023 - 2026
+DUT Informatique - 2021 - 2023
+
+Expérience
+Stage Administrateur systèmes - TechNet, Fès   06/2025 - 08/2025
+- Supervision de serveurs Linux et configuration de pare-feu
+
+Langues
+Français (courant), Anglais (lu et écrit), Arabe (natif)

@@ -1,0 +1,23 @@
+Laura Martin
+Senior Project Manager
+laura.martin@example.com | +1 415 555 0134
+
+Summary
+Project manager with 7 years of experience leading cross-functional software projects with Agile and Scrum.
+
+Skills
+Project management, Agile, Scrum, Jira, Product management
+Excel, SQL, Power BI
+Leadership, negotiation, communication skills
+
+Experience
+Senior Project Manager - SoftWorks, Boston   03/2019 - 10/2026
+- Led delivery of 12 projects with teams of up to 15 people
+- Negotiated scope and deadlines with clients
+- Built weekly reporting dashboards in Power BI
+
+Education
+MBA, Boston University - 2016 - 2018
+
+Languages
+English (native), French (intermediate)

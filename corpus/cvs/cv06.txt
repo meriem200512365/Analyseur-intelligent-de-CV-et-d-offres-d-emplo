@@ -1,0 +1,24 @@
+Hamza Berrada
+Ingénieur logiciel Java / Spring
+hamza.berrada@example.com | +212 6 70 11 22 33
+Marié, 2 enfants
+
+Profil
+Ingénieur logiciel avec 6 ans d'expérience en architecture microservices pour le secteur bancaire.
+
+Compétences
+Java, Spring Boot, Microservices, Kafka, PostgreSQL, Oracle
+Docker, Kubernetes, Jenkins, Git
+Agile, Scrum, leadership technique
+
+Expérience professionnelle
+Ingénieur logiciel senior - BankTech, Casablanca   09/2020 - 10/2026
+- Conception de microservices Java / Spring Boot et d'API REST
+- Industrialisation des déploiements avec Jenkins et Kubernetes
+- Encadrement d'une équipe de 5 développeurs
+
+Formation
+Diplôme d'ingénieur d'État en informatique - ENSIAS - 2015 - 2020
+
+Langues
+Français (courant), Anglais (technique), Arabe (natif)

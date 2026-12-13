@@ -1,0 +1,29 @@
+Youssef El Amrani
+Développeur Full Stack
+youssef.elamrani@example.com
+Tél : 06 12 98 76 54
+Âge : 28 ans
+
+Profil
+Développeur full stack avec 4 ans d'expérience sur des applications web, à l'aise en méthode agile.
+
+Compétences techniques
+JavaScript, TypeScript, React, Node.js, Express, MongoDB, PostgreSQL
+Docker, Git, GitLab CI, Jira
+Soft skills : autonomie, travail en équipe, sens de la communication
+
+Expérience professionnelle
+Développeur Full Stack - WebFactory, Rabat - 01/2024 - 10/2026
+- Développement d'interfaces React et d'API REST avec Node.js et Express
+- Mise en place du pipeline d'intégration continue sur GitLab
+- Participation aux cérémonies Scrum (sprints de 2 semaines)
+
+Développeur Web - Studio Pixel, Casablanca - 09/2022 - 12/2023
+- Sites vitrines et back-office en JavaScript et PHP
+- Gestion de bases PostgreSQL
+
+Formation
+Licence en informatique - Université Hassan II - 2018 - 2021
+
+Langues
+Français (courant), Anglais (professionnel), Arabe (natif)

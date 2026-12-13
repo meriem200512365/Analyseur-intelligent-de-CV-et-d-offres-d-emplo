@@ -1,0 +1,30 @@
+Salma Idrissi
+Étudiante en cycle ingénieur - Intelligence Artificielle
+salma.idrissi@example.com | +212 6 61 23 45 67
+Née le 14/05/2003 - Nationalité marocaine
+
+Profil
+Étudiante ingénieure en IA, passionnée par le traitement du langage naturel. Curieuse et rigoureuse, je cherche un stage de fin d'études.
+
+Compétences
+Langages : Python, SQL, Java
+Data / IA : scikit-learn, Pandas, Hugging Face
+Outils : Git, Docker, Power BI
+Qualités : esprit d'équipe, communication
+
+Expérience professionnelle
+Stagiaire Data - Atlas Analytics (Casablanca)   07/2025 - 09/2025
+- Création d'une API avec FastAPI pour exposer un modèle de classification de textes
+- Entraînement de modèles d'apprentissage automatique et évaluation (F1-score)
+- Tableaux de bord de suivi réalisés avec Power BI
+
+Projets
+- Chatbot de FAQ : recherche sémantique avec des embeddings et un LLM (Hugging Face)
+- Analyse de sentiments d'avis clients en français et en arabe (NLP)
+
+Formation
+Cycle ingénieur, École Marocaine des Sciences de l'Ingénieur (EMSI) - 2022 - 2027
+Classes préparatoires - 2020 - 2022
+
+Langues
+Français (courant), Anglais (B2, TOEIC 850), Arabe (langue maternelle)

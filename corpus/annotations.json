@@ -1,0 +1,704 @@
+{
+ "_note": "Annotations de référence PROVISOIRES rédigées par l'auteur du code d'après sa lecture des textes ; à relire et remplacer par l'annotation manuelle de l'équipe (et des scores d'évaluateurs humains réels).",
+ "cvs": {
+  "cv01": {
+   "language": "fr",
+   "years": 0.2,
+   "sections": [
+    "profil",
+    "competences",
+    "experiences",
+    "projets",
+    "formation",
+    "langues"
+   ],
+   "skills": [
+    "Python",
+    "SQL",
+    "Java",
+    "Scikit-learn",
+    "Pandas",
+    "Hugging Face",
+    "Git",
+    "Docker",
+    "Power BI",
+    "Travail en équipe",
+    "Communication",
+    "FastAPI",
+    "Machine Learning",
+    "Rigueur",
+    "Curiosité",
+    "NLP",
+    "IA générative",
+    "Anglais",
+    "Français",
+    "Arabe",
+    "Data Visualization"
+   ],
+   "pii": [
+    "Salma Idrissi",
+    "salma.idrissi@example.com",
+    "+212 6 61 23 45 67",
+    "14/05/2003",
+    "Nationalité marocaine"
+   ]
+  },
+  "cv02": {
+   "language": "fr",
+   "years": 4.0,
+   "sections": [
+    "profil",
+    "competences",
+    "experiences",
+    "formation",
+    "langues"
+   ],
+   "skills": [
+    "JavaScript",
+    "TypeScript",
+    "React",
+    "Node.js",
+    "Express",
+    "MongoDB",
+    "PostgreSQL",
+    "Docker",
+    "Git",
+    "GitLab CI",
+    "Jira",
+    "Autonomie",
+    "Travail en équipe",
+    "Communication",
+    "REST API",
+    "CI/CD",
+    "Agile",
+    "Scrum",
+    "PHP",
+    "Anglais",
+    "Français",
+    "Arabe"
+   ],
+   "pii": [
+    "Youssef El Amrani",
+    "youssef.elamrani@example.com",
+    "06 12 98 76 54",
+    "Âge : 28 ans"
+   ]
+  },
+  "cv03": {
+   "language": "en",
+   "years": 4.2,
+   "sections": [
+    "profil",
+    "competences",
+    "experiences",
+    "formation",
+    "langues"
+   ],
+   "skills": [
+    "Python",
+    "SQL",
+    "Scala",
+    "Apache Spark",
+    "Kafka",
+    "Airflow",
+    "AWS",
+    "Docker",
+    "Terraform",
+    "Git",
+    "Linux",
+    "PostgreSQL",
+    "Cassandra",
+    "ETL",
+    "Data Engineering",
+    "Communication",
+    "Data Visualization",
+    "Anglais",
+    "Français"
+   ],
+   "pii": [
+    "Omar Benjelloun",
+    "omar.benjelloun@example.com",
+    "+33 6 11 22 33 44",
+    "linkedin.com/in/omarbenj"
+   ]
+  },
+  "cv04": {
+   "language": "fr",
+   "years": 7.9,
+   "sections": [
+    "profil",
+    "competences",
+    "experiences",
+    "formation",
+    "certifications",
+    "langues"
+   ],
+   "skills": [
+    "Excel",
+    "SQL",
+    "Power BI",
+    "Python",
+    "Statistiques",
+    "Rigueur",
+    "Esprit d'analyse",
+    "Communication",
+    "Gestion de projet",
+    "Data Visualization",
+    "Data Analysis",
+    "Anglais",
+    "Français",
+    "Arabe"
+   ],
+   "pii": [
+    "Nadia Chraibi",
+    "nadia.chraibi@example.com",
+    "0661 00 11 22"
+   ]
+  },
+  "cv05": {
+   "language": "en",
+   "years": 5.25,
+   "sections": [
+    "profil",
+    "competences",
+    "experiences",
+    "formation",
+    "langues"
+   ],
+   "skills": [
+    "Python",
+    "PyTorch",
+    "TensorFlow",
+    "Scikit-learn",
+    "Hugging Face",
+    "Machine Learning",
+    "Deep Learning",
+    "NLP",
+    "Computer Vision",
+    "MLOps",
+    "AWS",
+    "Docker",
+    "Kubernetes",
+    "Git",
+    "SQL",
+    "Leadership",
+    "Résolution de problèmes",
+    "CI/CD",
+    "Anglais",
+    "Arabe"
+   ],
+   "pii": [
+    "Karim Tazi",
+    "karim.tazi@example.com",
+    "+44 7700 900123"
+   ]
+  },
+  "cv06": {
+   "language": "fr",
+   "years": 6.1,
+   "sections": [
+    "profil",
+    "competences",
+    "experiences",
+    "formation",
+    "langues"
+   ],
+   "skills": [
+    "Java",
+    "Spring Boot",
+    "Microservices",
+    "Kafka",
+    "PostgreSQL",
+    "Oracle Database",
+    "Docker",
+    "Kubernetes",
+    "Jenkins",
+    "Git",
+    "Agile",
+    "Scrum",
+    "Leadership",
+    "REST API",
+    "Anglais",
+    "Français",
+    "Arabe"
+   ],
+   "pii": [
+    "Hamza Berrada",
+    "hamza.berrada@example.com",
+    "+212 6 70 11 22 33",
+    "Marié, 2 enfants"
+   ]
+  },
+  "cv07": {
+   "language": "fr",
+   "years": 0.2,
+   "sections": [
+    "competences",
+    "projets",
+    "formation",
+    "experiences",
+    "langues"
+   ],
+   "skills": [
+    "Linux",
+    "Bash",
+    "Réseaux",
+    "Wireshark",
+    "pfSense",
+    "Cybersécurité",
+    "Metasploit",
+    "Python",
+    "Git",
+    "Docker",
+    "Monitoring",
+    "Anglais",
+    "Français",
+    "Arabe"
+   ],
+   "pii": [
+    "Anas Lahlou",
+    "anas.lahlou@example.com",
+    "+212 6 55 44 33 22"
+   ]
+  },
+  "cv08": {
+   "language": "en",
+   "years": 7.6,
+   "sections": [
+    "profil",
+    "competences",
+    "experiences",
+    "formation",
+    "langues"
+   ],
+   "skills": [
+    "Gestion de projet",
+    "Agile",
+    "Scrum",
+    "Jira",
+    "Product Management",
+    "Excel",
+    "SQL",
+    "Power BI",
+    "Leadership",
+    "Négociation",
+    "Communication",
+    "Data Visualization",
+    "Anglais",
+    "Français"
+   ],
+   "pii": [
+    "Laura Martin",
+    "laura.martin@example.com",
+    "+1 415 555 0134"
+   ]
+  }
+ },
+ "offers": {
+  "off01": {
+   "language": "fr",
+   "required": [
+    "Python",
+    "SQL",
+    "Machine Learning",
+    "NLP",
+    "Git",
+    "Anglais",
+    "Travail en équipe",
+    "Communication"
+   ],
+   "preferred": [
+    "Hugging Face",
+    "IA générative",
+    "Docker"
+   ],
+   "min_years": null,
+   "min_level": 5
+  },
+  "off02": {
+   "language": "fr",
+   "required": [
+    "JavaScript",
+    "React",
+    "Node.js",
+    "PostgreSQL",
+    "REST API",
+    "Git"
+   ],
+   "preferred": [
+    "TypeScript",
+    "Docker",
+    "CI/CD",
+    "Agile"
+   ],
+   "min_years": 3,
+   "min_level": null
+  },
+  "off03": {
+   "language": "en",
+   "required": [
+    "Python",
+    "SQL",
+    "Apache Spark",
+    "Airflow",
+    "AWS",
+    "ETL",
+    "Data Engineering"
+   ],
+   "preferred": [
+    "Kafka",
+    "Terraform",
+    "Kubernetes"
+   ],
+   "min_years": 5,
+   "min_level": null
+  },
+  "off04": {
+   "language": "fr",
+   "required": [
+    "Data Visualization",
+    "SQL",
+    "Excel",
+    "Power BI",
+    "Statistiques",
+    "Communication",
+    "Esprit d'analyse"
+   ],
+   "preferred": [
+    "Python",
+    "R"
+   ],
+   "min_years": 1,
+   "min_level": null
+  },
+  "off05": {
+   "language": "fr",
+   "required": [
+    "Docker",
+    "Kubernetes",
+    "CI/CD",
+    "GitLab CI",
+    "Jenkins",
+    "Linux",
+    "Terraform",
+    "Git",
+    "Cloud Computing"
+   ],
+   "preferred": [
+    "AWS",
+    "Monitoring",
+    "Python"
+   ],
+   "min_years": 3,
+   "min_level": null
+  }
+ },
+ "human_scores": [
+  {
+   "cv": "cv01",
+   "offer": "off01",
+   "score": 88
+  },
+  {
+   "cv": "cv01",
+   "offer": "off04",
+   "score": 55
+  },
+  {
+   "cv": "cv01",
+   "offer": "off02",
+   "score": 22
+  },
+  {
+   "cv": "cv01",
+   "offer": "off05",
+   "score": 28
+  },
+  {
+   "cv": "cv02",
+   "offer": "off02",
+   "score": 92
+  },
+  {
+   "cv": "cv02",
+   "offer": "off05",
+   "score": 40
+  },
+  {
+   "cv": "cv02",
+   "offer": "off04",
+   "score": 20
+  },
+  {
+   "cv": "cv03",
+   "offer": "off03",
+   "score": 93
+  },
+  {
+   "cv": "cv03",
+   "offer": "off05",
+   "score": 58
+  },
+  {
+   "cv": "cv03",
+   "offer": "off04",
+   "score": 48
+  },
+  {
+   "cv": "cv03",
+   "offer": "off01",
+   "score": 40
+  },
+  {
+   "cv": "cv04",
+   "offer": "off04",
+   "score": 82
+  },
+  {
+   "cv": "cv04",
+   "offer": "off01",
+   "score": 28
+  },
+  {
+   "cv": "cv05",
+   "offer": "off01",
+   "score": 80
+  },
+  {
+   "cv": "cv05",
+   "offer": "off03",
+   "score": 55
+  },
+  {
+   "cv": "cv05",
+   "offer": "off05",
+   "score": 52
+  },
+  {
+   "cv": "cv06",
+   "offer": "off02",
+   "score": 42
+  },
+  {
+   "cv": "cv06",
+   "offer": "off05",
+   "score": 62
+  },
+  {
+   "cv": "cv06",
+   "offer": "off03",
+   "score": 38
+  },
+  {
+   "cv": "cv07",
+   "offer": "off05",
+   "score": 55
+  },
+  {
+   "cv": "cv07",
+   "offer": "off01",
+   "score": 20
+  },
+  {
+   "cv": "cv08",
+   "offer": "off04",
+   "score": 42
+  }
+ ],
+ "gaps": {
+  "cv01|off01": {
+   "Python": "acquise",
+   "SQL": "acquise",
+   "Machine Learning": "a_valoriser",
+   "NLP": "acquise",
+   "Git": "acquise",
+   "Anglais": "acquise",
+   "Travail en équipe": "acquise",
+   "Communication": "acquise",
+   "Hugging Face": "acquise",
+   "IA générative": "a_valoriser",
+   "Docker": "acquise"
+  },
+  "cv01|off04": {
+   "Data Visualization": "a_valoriser",
+   "SQL": "acquise",
+   "Excel": "manquante",
+   "Power BI": "acquise",
+   "Statistiques": "proche",
+   "Communication": "acquise",
+   "Esprit d'analyse": "manquante",
+   "Python": "acquise",
+   "R": "proche"
+  },
+  "cv02|off02": {
+   "JavaScript": "acquise",
+   "React": "acquise",
+   "Node.js": "acquise",
+   "PostgreSQL": "acquise",
+   "REST API": "a_valoriser",
+   "Git": "acquise",
+   "TypeScript": "acquise",
+   "Docker": "acquise",
+   "CI/CD": "a_valoriser",
+   "Agile": "acquise"
+  },
+  "cv03|off03": {
+   "Python": "acquise",
+   "SQL": "acquise",
+   "Apache Spark": "acquise",
+   "Airflow": "acquise",
+   "AWS": "acquise",
+   "ETL": "a_valoriser",
+   "Data Engineering": "acquise",
+   "Kafka": "acquise",
+   "Terraform": "acquise",
+   "Kubernetes": "proche"
+  },
+  "cv04|off04": {
+   "Data Visualization": "a_valoriser",
+   "SQL": "acquise",
+   "Excel": "acquise",
+   "Power BI": "acquise",
+   "Statistiques": "acquise",
+   "Communication": "acquise",
+   "Esprit d'analyse": "acquise",
+   "Python": "acquise",
+   "R": "proche"
+  },
+  "cv05|off01": {
+   "Python": "acquise",
+   "SQL": "acquise",
+   "Machine Learning": "acquise",
+   "NLP": "acquise",
+   "Git": "acquise",
+   "Anglais": "acquise",
+   "Travail en équipe": "proche",
+   "Communication": "manquante",
+   "Hugging Face": "acquise",
+   "IA générative": "proche",
+   "Docker": "acquise"
+  }
+ },
+ "aliases": [
+  {
+   "raw": "JS",
+   "canonical": "JavaScript"
+  },
+  {
+   "raw": "javascript",
+   "canonical": "JavaScript"
+  },
+  {
+   "raw": "Node",
+   "canonical": "Node.js"
+  },
+  {
+   "raw": "NodeJS",
+   "canonical": "Node.js"
+  },
+  {
+   "raw": "reactjs",
+   "canonical": "React"
+  },
+  {
+   "raw": "React.js",
+   "canonical": "React"
+  },
+  {
+   "raw": "Postgres",
+   "canonical": "PostgreSQL"
+  },
+  {
+   "raw": "postgre sql",
+   "canonical": "PostgreSQL"
+  },
+  {
+   "raw": "MS SQL",
+   "canonical": "SQL Server"
+  },
+  {
+   "raw": "apprentissage automatique",
+   "canonical": "Machine Learning"
+  },
+  {
+   "raw": "ML",
+   "canonical": "Machine Learning"
+  },
+  {
+   "raw": "apprentissage profond",
+   "canonical": "Deep Learning"
+  },
+  {
+   "raw": "traitement du langage naturel",
+   "canonical": "NLP"
+  },
+  {
+   "raw": "sklearn",
+   "canonical": "Scikit-learn"
+  },
+  {
+   "raw": "scikit learn",
+   "canonical": "Scikit-learn"
+  },
+  {
+   "raw": "Tensor flow",
+   "canonical": "TensorFlow"
+  },
+  {
+   "raw": "k8s",
+   "canonical": "Kubernetes"
+  },
+  {
+   "raw": "conteneurs",
+   "canonical": "Docker"
+  },
+  {
+   "raw": "GCP",
+   "canonical": "Google Cloud"
+  },
+  {
+   "raw": "Amazon Web Services",
+   "canonical": "AWS"
+  },
+  {
+   "raw": "intégration continue",
+   "canonical": "CI/CD"
+  },
+  {
+   "raw": "esprit d'équipe",
+   "canonical": "Travail en équipe"
+  },
+  {
+   "raw": "teamwork",
+   "canonical": "Travail en équipe"
+  },
+  {
+   "raw": "analytical skills",
+   "canonical": "Esprit d'analyse"
+  },
+  {
+   "raw": "problem solving",
+   "canonical": "Résolution de problèmes"
+  },
+  {
+   "raw": "gestion de projets",
+   "canonical": "Gestion de projet"
+  },
+  {
+   "raw": "Power-BI",
+   "canonical": "Power BI"
+  },
+  {
+   "raw": "Spring",
+   "canonical": "Spring Boot"
+  },
+  {
+   "raw": "PySpark",
+   "canonical": "Apache Spark"
+  },
+  {
+   "raw": "Hugging-Face",
+   "canonical": "Hugging Face"
+  }
+ ]
+}

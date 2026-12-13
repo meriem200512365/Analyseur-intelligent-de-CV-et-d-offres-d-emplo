@@ -1,0 +1,27 @@
+Omar Benjelloun
+Data Engineer
+omar.benjelloun@example.com | +33 6 11 22 33 44 | linkedin.com/in/omarbenj
+
+Summary
+Data engineer with 4 years of experience building batch and streaming data pipelines on AWS.
+
+Skills
+Languages: Python, SQL, Scala
+Big data: Apache Spark, Kafka, Airflow
+Cloud & DevOps: AWS, Docker, Terraform, Git, Linux
+Databases: PostgreSQL, Cassandra
+
+Work Experience
+Data Engineer - Datalyze, Paris   02/2022 - 12/2025
+- Designed ETL pipelines with Airflow and Spark processing 2 TB per day
+- Migrated on-premise workloads to AWS using Terraform
+- Mentored two junior engineers; strong communication with product teams
+
+Junior Data Analyst - FinCo, Lyon   09/2021 - 01/2022
+- SQL reporting and dashboards
+
+Education
+Master in Computer Science, Université de Lyon - 2019 - 2021
+
+Languages
+English (fluent), French (native)

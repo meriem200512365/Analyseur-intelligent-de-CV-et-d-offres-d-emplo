@@ -1,0 +1,17 @@
+Ingénieur DevOps (H/F)
+
+Le poste
+Vous rejoignez l'équipe plateforme pour automatiser nos déploiements et fiabiliser notre infrastructure cloud.
+
+Compétences requises
+- Au moins 3 ans d'expérience en DevOps ou en administration système
+- Docker et Kubernetes
+- Pipelines CI/CD (GitLab CI ou Jenkins)
+- Linux
+- Terraform (infrastructure as code)
+- Git
+
+Un plus
+- Expérience sur AWS
+- Supervision avec Prometheus et Grafana
+- Scripts Python

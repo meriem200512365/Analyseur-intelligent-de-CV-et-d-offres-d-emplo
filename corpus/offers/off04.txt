@@ -1,0 +1,15 @@
+Analyste de données junior (H/F)
+
+Votre mission
+- Produire des tableaux de bord et des analyses pour les équipes commerciales
+- Extraire et nettoyer les données avec SQL
+
+Profil
+- 1 an d'expérience minimum sur un poste d'analyse ou de reporting
+- Maîtrise d'Excel et de Power BI
+- Bonnes bases en statistiques
+- Excellente communication, capacité à vulgariser les résultats
+- Esprit d'analyse
+
+Plus apprécié
+- Python ou R
